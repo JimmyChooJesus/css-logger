@@ -1,0 +1,20 @@
+{
+  "name": "CSS keylogger - remote css",
+  "version": "0.0.1",
+  "manifest_version": 3,
+  "description": "CSS keylogger",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "CSS keylogger"
+  },
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "permissions": [
+    "tabs",
+    "scripting"
+  ]
+}
